@@ -6,22 +6,6 @@ const loadData = () => {
 }
 
 
-const loadPost = () => {
-    const url = 'https://jsonplaceholder.typicode.com/posts' ;
-    fetch(url)
-    .then(res=> res.json())
-    .then(json=> {
-
-        console.log(json)
-        displayPost(json)})
-}
-
-
-const displayPost = (post) => {
-    post.forEach((post)=> {
-        console.log(post)
-    })
-}
 
 
 
